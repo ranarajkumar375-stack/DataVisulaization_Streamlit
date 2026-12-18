@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 
-st.title("Dashboard of sales")
+st.title("New App sales of a company")
 
 # Read CSV file
 csv_path = Path(__file__).parent / "sales.csv"
